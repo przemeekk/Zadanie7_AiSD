@@ -1,2 +1,1 @@
-# Zadanie7_AiSD
-Zadanie7_AiSD
+Przemysław Malinowski zadanie 7 z AiSD
